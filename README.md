@@ -1,1 +1,1 @@
-# Corso-informatica-seguransa
+# Corso de informática, segurança 
